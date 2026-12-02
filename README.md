@@ -19,7 +19,8 @@ $$\dot\theta_i = \omega_i + \frac{K_i}{k_i}\sum_j A_{ij}\sin(\theta_j-\theta_i)$
 - When synced, oscillators whose natural frequencies ($\omega$) are close to the mean drop their coupling near zero and coast. Fast and slow outliers have to pay a high coupling cost to stay locked in, forming a clear V-shaped when plotting learned $K_i$, against $\omega$
 
 
-<img width="800" height="500" align="center" alt="image" src="https://github.com/user-attachments/assets/429373f0-05d7-4ee0-9a19-bed1e1c4448f" />
+<img width="1087" height="838" alt="image" src="https://github.com/user-attachments/assets/8e0f2415-1b9f-4486-9583-a005f1652b01" />
+
 
 ## SAMPLE-ANIMATION
 when c=0.02, we observe that with time, the nodes form an arc, while some nodes dont (they dont get coupled), so 
