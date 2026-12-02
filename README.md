@@ -17,7 +17,24 @@ $$\dot\theta_i = \omega_i + \frac{K_i}{k_i}\sum_j A_{ij}\sin(\theta_j-\theta_i)$
  
 
 <img width="1087" height="838" alt="image" src="https://github.com/user-attachments/assets/8e0f2415-1b9f-4486-9583-a005f1652b01" />
- 
+
+a. Solid grey line is the baseline where all the agents share a uniform K, showing sharp
+synchronization transition around k = 3.
+At low cost: the learned points sit above and to the left of gray line achieving high
+synchroniztion with lowe average coupling than the uniform baseline.
+
+b. Compares three curves with circular markers: a grey social planner curve(uniform K) an
+organe curve('selfish, start strong) and a blue curve("selfish, stat weak)
+By start strong we mean having high $\mu$, so more
+
+At c=0.02 and c=0.05 the strong-start selfish agents slightly overperforms the uniform
+planner whereas weak-start agents fall into a lower-welfare coordination trap at c=0.05
+
+c.  tracks global synchronization r over learning parameters. At c=0.05 the system is bistable-the solid orange line maintains high sync around r=0.8 while the solid blue line remains incogerent near r=0.1-0.3.
+
+d. Compares the synced equilibrium from a strong start(orange dots) against the incoherent
+equilirium from a weak start.
+
 Runs ending synchronized (r > 0.5), out of 6:
  
 | cost c | weak start | strong start |
