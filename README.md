@@ -17,6 +17,7 @@ $$\dot\theta_i = \omega_i + \frac{K_i}{k_i}\sum_j A_{ij}\sin(\theta_j-\theta_i)$
  
 
 <img width="1087" height="838" alt="image" src="https://github.com/user-attachments/assets/8e0f2415-1b9f-4486-9583-a005f1652b01" />
+
 **Panel a:** <br>
 Solid grey line is the baseline where all the agents share a uniform K, showing sharp
 synchronization transition around k = 3.
