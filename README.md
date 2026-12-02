@@ -13,13 +13,26 @@ $$\dot\theta_i = \omega_i + \frac{K_i}{k_i}\sum_j A_{ij}\sin(\theta_j-\theta_i)$
 - Oscillators get rewarded for staying aligned with their local neighbors, but paying attention costs energy( $c\cdot K_i$).
 
 
-## OBSERVATIONS
-- At c=0.05, when every oscillator starts out of sync trying to couple is pointless so everyone drops their $K_i$ to zero. And if they all start synced they stay synced
-- When cost becomes too high even when oscillators start in sync, agents slowly lower their coupling to save cost until the whole group suddenly collapses into chaos
-- When synced, oscillators whose natural frequencies ($\omega$) are close to the mean drop their coupling near zero and coast. Fast and slow outliers have to pay a high coupling cost to stay locked in, forming a clear V-shaped when plotting learned $K_i$, against $\omega$
-
+## Results
+ 
 
 <img width="1087" height="838" alt="image" src="https://github.com/user-attachments/assets/8e0f2415-1b9f-4486-9583-a005f1652b01" />
+ 
+Runs ending synchronized (r > 0.5), out of 6:
+ 
+| cost c | weak start | strong start |
+|---|---|---|
+| 0.02 | 5/6 | 6/6 |
+| **0.05** | **0/6** | **4/6** |
+| 0.10 | 0/6 | 0/6 |
+| 0.20 | 0/6 | 0/6 |
+ 
+1. **Bistability at intermediate cost.** At c = 0.05 the starting state decides whether the network synchronizes. Cheaper, it always syncs; costlier, it never does.
+2. **A coordination trap.** Weak-start agents at c = 0.05 keep paying for coupling (K ≈ 1.9) but never synchronize (r ≈ 0.18), because coupling only pays off when neighbours couple too.
+3. **Free riders.** When synchronized, oscillators near the mean frequency stop coupling (K ≈ 0), while fast and slow outliers pay a lot to stay locked, giving a V shape in K against ω.
+4. **Cost of selfishness.** Selfish agents divide coupling efficiently but choose too little of it. They match the best uniform coupling when coupling is cheap and fall further behind as cost rises: at c = 0.2 they earn nothing, where uniform coupling still earns a positive payoff.
+
+
 
 
 ## SAMPLE-ANIMATION
@@ -28,3 +41,6 @@ they do their own thing. The arc nodes become full coupled i.e they all have the
 
 
 <img src="selfish_kuramot.gif" alt="Demo GIF" width="600" />
+
+- Related: Yin, Mehta, Meyn & Shanbhag, "Synchronization of coupled oscillators is a game", *IEEE TAC* (2012).
+- Limitations: 6 seeds, one network type, and a uniform (not fully optimal) benchmark.
